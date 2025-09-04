@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "user@example.com",
+      "password": "password123"
+    },
+    {
+      "id": 2,
+      "email": "john.doe@test.com",
+      "password": "testuser"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Jane Doe",
+      "email": "jane.doe@example.com",
+      "position": "Software Engineer"
+    },
+    {
+      "id": 2,
+      "name": "John Smith",
+      "email": "john.smith@example.com",
+      "position": "Project Manager"
+    }
+  ],
+  "dtr": [
+    {
+      "id": 1,
+      "employeeId": 1,
+      "date": "2025-09-01",
+      "timeIn": "09:00:00 AM",
+      "timeOut": "05:00:00 PM"
+    },
+    {
+      "id": 2,
+      "employeeId": 1,
+      "date": "2025-09-02",
+      "timeIn": "08:55:00 AM",
+      "timeOut": "05:05:00 PM"
+    },
+    {
+      "id": 3,
+      "employeeId": 1,
+      "date": "2025-09-03",
+      "timeIn": "09:02:00 AM",
+      "timeOut": "04:58:00 PM"
+    },
+    {
+      "id": 4,
+      "employeeId": 1,
+      "date": "2025-09-04",
+      "timeIn": "09:00:00 AM",
+      "timeOut": null
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+/* src/styles/main.css */
+:root {
+  --primary-color: #004481;
+  --secondary-color: #2c3e50;
+  --bg-color-light: #f4f7f9;
+  --bg-color-dark: #34495e;
+  --text-color-light: #ffffff;
+  --text-color-dark: #333333;
+  --warning-color: #e74c3c;
+  --border-color: #bdc3c7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color-light);
+  color: var(--text-color-dark);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+/* Base button styles */
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+  padding: 10px 20px;
+}
+
+.btn-primary:hover {
+  background-color: #003366;
+}
+
+.btn-primary:disabled {
+  background-color: #a0a0a0;
+  cursor: not-allowed;
+}
+
+/* Modal styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Aligns modal to the top */
+  padding-top: 5%; /* Adjust this value to move the modal up or down */
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: var(--bg-color-light);
+  padding: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 414px;
+  max-height: 214px;;
+  width: 90%;
+  text-align: center;
+}

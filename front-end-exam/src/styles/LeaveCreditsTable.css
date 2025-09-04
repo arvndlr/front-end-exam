@@ -1,0 +1,25 @@
+/* src/styles/LeaveCreditsTable.css */
+.leave-credits-table-container {
+  padding: 20px;
+}
+
+.leave-credits-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leave-credits-table-container th,
+.leave-credits-table-container td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.leave-credits-table-container th {
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+.leave-credits-table-container tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}

@@ -1,0 +1,44 @@
+/* src/styles/DtrModal.css */
+
+.dtr-modal-content {
+  text-align: center;
+  padding: 20px 40px;
+}
+
+.dtr-modal-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.dtr-modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.dtr-modal-confirm {
+  /* Blue filled button for "Yes" */
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 10px 30px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.dtr-modal-confirm-timeout {
+  /* Black button for "Time Out" confirmation */
+  background-color: #1e1e1e;
+}
+
+.dtr-modal-cancel {
+  /* Transparent button for "Cancel" */
+  background-color: transparent;
+  color: #555;
+  padding: 10px 30px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  font-weight: bold;
+}

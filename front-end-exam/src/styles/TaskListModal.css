@@ -1,0 +1,38 @@
+/* src/styles/TaskListModal.css */
+.task-list-modal {
+  padding: 20px;
+  text-align: left;
+}
+
+.task-list-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+  text-align: center;
+}
+
+.task-list {
+  list-style-type: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.task-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.task-list li:last-child {
+  border-bottom: none;
+}
+
+.task-list-actions {
+  text-align: center;
+}
+
+.btn-close {
+  padding: 10px 20px;
+  background-color: #ccc;
+  color: var(--text-color-dark);
+}
